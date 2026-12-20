@@ -1,0 +1,53 @@
+﻿# Git history
+.git/
+
+# Node dependencies
+node_modules/
+
+# Python environments and caches
+.venv/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc/
+**/.pytest_cache/
+**/.mypy_cache/
+
+# Environment files and logs
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log
+
+# Generated outputs
+dist/
+coverage/
+.expo/web/
+**/tmp/
+**/temp/
+
+# Legacy prototype and backend are not part of the Android app
+/irads-backend/
+
+# Generated native Android build artifacts
+/android/.gradle/
+/android/.kotlin/
+/android/build/
+/android/app/build/
+/android/app/.cxx/
+/irads-mobile/eas-archive-inspect/
+/irads-mobile/backups/
+/irads-mobile/irads_ml_integration_patch/
+/irads-mobile/node_modules/
+/irads-mobile/.expo/
+/irads-mobile/dist/
+/irads-mobile/web-build/
+/irads-mobile/android/.gradle/
+/irads-mobile/android/.kotlin/
+/irads-mobile/android/build/
+/irads-mobile/android/app/build/
+/irads-mobile/android/app/.cxx/
+/irads-mobile/release-build.log
+/irads-mobile/eas-build-view.json
